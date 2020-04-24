@@ -19,9 +19,11 @@ import modul material desain pada app.module.ts
    ![9](https://user-images.githubusercontent.com/62318506/79970123-a8447c00-84bc-11ea-89a0-f396df7456b2.PNG)
 memasukan komponen desain pada app.component.html
    ![5](https://user-images.githubusercontent.com/62318506/79970101-a084d780-84bc-11ea-8ee5-6b6467af0e17.PNG)
+
 3. Membuat Desain UI
 - Membuat tombol tambah alamat untuk membuat alamat baru
 -setiap daftar alamat berisi 3 menu yaitu DEATIL,EDIT, dan DELETE
+
 4. Membuat Toolbar
 - menambahkan CSS pada file app.component.css
    ![6](https://user-images.githubusercontent.com/62318506/79970109-a1b60480-84bc-11ea-8c63-382b978b40dc.PNG)
@@ -30,12 +32,14 @@ memasukan komponen desain pada app.component.html
    ![11](https://user-images.githubusercontent.com/62318506/79970133-abd80300-84bc-11ea-8112-2e70c7e0ab71.PNG)
 - menambahkan button pada app.component.html
    ![15](https://user-images.githubusercontent.com/62318506/79970146-b09cb700-84bc-11ea-8a31-7f2f51007126.PNG)
+
 5. Membuat Card Daftar Alamat
 - memasukan komponen Card, List, dan Icon kedalam app.module.ts
    ![10](https://user-images.githubusercontent.com/62318506/79970125-a975a900-84bc-11ea-8f5d-3ee33f21b78d.PNG)
    ![11](https://user-images.githubusercontent.com/62318506/79970133-abd80300-84bc-11ea-8112-2e70c7e0ab71.PNG)
 - membuat desain card pada app.component.html
    ![15](https://user-images.githubusercontent.com/62318506/79970146-b09cb700-84bc-11ea-8a31-7f2f51007126.PNG)
+
 6. Membuat List Menu
 - menambahkan modul menu pada app.module.ts
    ![10](https://user-images.githubusercontent.com/62318506/79970125-a975a900-84bc-11ea-8f5d-3ee33f21b78d.PNG)
@@ -183,3 +187,5 @@ Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigni
    ![22](https://user-images.githubusercontent.com/62318506/79970198-c14d2d00-84bc-11ea-9f9d-66b3b7a2a2d4.PNG)
 
 
+TERDAPAT EROR CORS POLICY
+![IMG_20200413_114403_835](https://user-images.githubusercontent.com/62318506/80174540-199b4080-861d-11ea-8ef9-65542bca4412.jpg)
